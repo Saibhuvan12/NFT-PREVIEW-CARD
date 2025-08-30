@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&display=swap');
+
+
+*{
+    margin:0%;
+    
+}
+body{
+    background-color: hsl(217, 54%, 11%);
+    display:flex;
+    justify-content: center;
+    align-items:center;
+    font-family:Outfit ;
+    height: 100vh; 
+}
+.bold{
+    margin: 10px;
+    font-size:18px;
+    font-weight: 400;
+    color:hsl(0, 0%, 100%);
+}
+.light{
+    margin: 10px;
+    font-size:18px;
+    color:hsl(215, 32%, 27%);
+    font-family:Outfit;
+}
+.equilibrium {
+    background-color: rgb(4, 25, 65);
+    margin:0 50px;
+    width: 320px;
+    display: flex;
+    flex-direction: column;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px;
+}
+.line {
+    width: 100%;
+    background-color: white;
+    height: 1px;
+}
+.page{
+    height: 300px;
+    border-radius: 10px;
+
+}
+.diam-content{
+    color:hsl(178, 100%, 50%);
+    
+    margin-left: 10px;
+}
+.time-content{
+    color:hsl(215, 32%,27% );
+    margin-left: 10px;
+}
+.flex-container{
+    display:flex;
+    justify-content: space-between;
+    
+}
+.time-container{
+    margin:10px;
+    display:flex;
+}
+.diamond-container{
+    margin:10px;
+    display:flex;
+}
+details{
+    color:hsl(215, 32%, 27%);
+}
+span{
+    
+    color:hsl(0, 0%, 100%);
+}
+.joy{
+    margin-top: 11px;;
+    display: flex;
+    align-items: center;
+}
+.profile{
+    width:30px;
+    margin-right: 10px;
+}
